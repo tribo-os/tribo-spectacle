@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo Spectacle",
+  "versao": "1.0.0",
+  "categoria": "Produtividade",
+  "descricao": "Capturador de screenshot e editor Canvas estilo KDE Spectacle (recorte, setas, texto, marcador, desfoque/blur e temporizador), integrado ao Workspace.",
+  "licenca": "MIT"
+}

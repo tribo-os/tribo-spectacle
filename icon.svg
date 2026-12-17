@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="sp-lens" x1="36" y1="36" x2="92" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#sp-bg)" stroke="#334155" stroke-width="2"/>
+  <!-- Cantoneiras de recorte (Spectacle) -->
+  <path d="M24 44V28a4 4 0 0 1 4-4h16" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M84 24h16a4 4 0 0 1 4 4v16" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M104 84v16a4 4 0 0 1-4 4H84" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M44 104H28a4 4 0 0 1-4-4V84" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <!-- Lente central -->
+  <circle cx="64" cy="64" r="24" fill="url(#sp-lens)" opacity="0.22"/>
+  <circle cx="64" cy="64" r="18" stroke="url(#sp-lens)" stroke-width="4.5"/>
+  <circle cx="64" cy="64" r="7" fill="#e0f2fe"/>
+  <circle cx="71" cy="57" r="2.5" fill="#ffffff"/>
+</svg>
